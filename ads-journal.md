@@ -277,3 +277,23 @@ Source : Adspirer (données de la veille) + formulaire. Aucune donnée personnel
 ## 2026-11-16 — Pilier « POV » : accord de Kevin
 
 - **Kevin :** « ok option a + H1 » → pilier sans bouche, voix intérieure Algenib + sous-titres, accroche « POV : tu es un 3ème pilier A en assurance… et personne ne t'a regardé depuis 2014. », 3 plans Kling v4 image-to-video (tiroir poussiéreux / montre et soupir / tiroir qui s'ouvre). Plafond 5,80 $ (nominal ~4,49 $). Dépense pilier antérieure : 2,28 $.
+
+## 2026-12-01 — Bilan Meta (période 16.11 → 30.11 + cumul depuis le lancement)
+
+Source : Adspirer (données de la veille) + formulaire. Aucune donnée personnelle reportée. Pas de point perf le 23.11 : les nouvelles créas (V1 courte selfie, V3 chat iMessage/WhatsApp, pilier POV) n'ont **pas** été lancées.
+
+**16.11 → 30.11 (15 j) :** 1 415 CHF · 26 580 impressions · CTR 2,48 % · CPC 2,15 CHF · **18 leads** · **8 « en assurance » (44 %)**, dont 7 travaillent en Suisse → **~177 CHF par lead pré-qualifié** (cible 100). Le 01.12 au matin : 1 lead « en assurance » (V4).
+
+| Pub | Dépense | CTR | Leads | « En assurance » | CHF/pré-qualifié |
+|---|---|---|---|---|---|
+| V4_motion_C (texte 1) | 459 | 1,24 % | 5 | 4 | **115** |
+| V2_AB-hookA_banque (texte 1) | 322 | 7,33 % | 11 | 3 (dont 1 en France) | **107** |
+| V4b texte filtrant | 275 | 1,24 % | 1 | 1 | 275 |
+| V2b texte filtrant | 175 | 2,85 % | 0 | 0 | — |
+| V1_Long_vendu | 140 | 5,04 % | 0 | 0 | — |
+| F1 / F2 / V3 (en pause depuis le 16.11) | 44 | — | 1 | 0 | — |
+
+**Cumul 02.11 → 30.11 :** ~2 783 CHF (dans le plafond mensuel de 3 050 CHF) · **46 leads** (~61 CHF/lead brut) · **15 « en assurance » (33 %)** → **~186 CHF par lead pré-qualifié**.
+
+**Lecture :** la part « en assurance » est remontée (0 % en sem. 2 → 44 %) après l'arrêt des visuels fixes. Les textes filtrants (V2b, V4b) n'ont pas marché : 450 CHF pour 1 lead. V4 (motion C) reste la pub la plus ciblée ; V2 fait du volume avec un CTR très élevé mais beaucoup de hors-cible (France, sans 3ème pilier A). V1 longue : 0 lead en 15 jours. Statuts réels (joignable / RDV / transfert) toujours inconnus.
+**Propositions (en attente d'accord) :** pause V2b, V4b, V1 longue ; garder V4 et V2 ; lancer les nouvelles créas validées (V1 courte selfie, V3 chat iMessage + WhatsApp) avec le texte 1 ; décider du pilier POV ; formulaire plus qualifiant ; obtenir les résultats des appels.
