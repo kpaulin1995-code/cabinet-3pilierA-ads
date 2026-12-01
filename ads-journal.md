@@ -315,3 +315,10 @@ Source : Adspirer (données de la veille) + formulaire. Aucune donnée personnel
 - Relu : 5 pubs actives (V2, V4, V5, V6, V7), 6 en pause. Budget 100 CHF/jour inchangé.
 
 **Landing Lovable proposée par Kevin** (troisieme-pilier-bancaire-analyse.lovable.app), relue : formulaire en 5 étapes, Calendly, mentions Tellancia + FINMA. **À corriger avant usage** (CLAUDE.md §3) : « indépendant » / « Notre regard indépendant » / « sans parti pris » (§3.5) ; noms d'assureurs dans le hero et le formulaire (§3.2) ; « le même avantage fiscal » en accroche (§3.8, frontaliers) ; n° LSFin absent ; ni e-mail ni téléphone. Pixel Meta non vérifié (aucun pixel sur le compte publicitaire).
+
+## 2026-12-01 — Pixel et remontée CRM
+
+- **Jeu de données / pixel `1117843691035686` (« Mon Pilier 3.ch ») :** reçoit déjà des événements CRM par l'API Conversions (sur nov.) : BAD 15, QUALIFIED 6, RDV fixé 4 (rien depuis 19 jours), CONVERTED 4. Pour Kevin, CONVERTED = RDV fixé ou très bon lead à mettre en RDV (pas un transfert signé).
+- **Landing Lovable republiée :** le code du pixel est bien présent (chargé après « Accepter » dans le bandeau cookies), avec PageView, Lead (eventID = id du lead, utile pour la déduplication avec l'API Conversions) et Schedule (Calendly). Textes conformes (plus de « indépendant », plus de noms d'assureurs, FINMA + LSFin, contact).
+- **Aucun événement site reçu au test de Kevin :** causes probables : extension AdBlock active dans son Chrome (bloque connect.facebook.net), cookies non acceptés, délai d'affichage (jusqu'à 30 min).
+- **À faire :** événement CRM « transfert signé » avec la valeur du capital ; relancer l'envoi « RDV fixé » ; plus tard, optimisation « leads de conversion ».
