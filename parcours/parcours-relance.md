@@ -39,3 +39,8 @@ Avant / après activation : part des leads « Pas de réponse » qui passent en 
 - Prénom qui signe ({conseiller}).
 - Numéro Twilio d'envoi : numéro suisse ? peut-il recevoir les réponses, et où arrivent-elles ?
 - Leads déjà en « Pas de réponse » avant l'activation : leur envoyer un SMS (relance de rattrapage) ou seulement les nouveaux ?
+
+## Mise à jour 01.12.2026 (13 h)
+- Signataire : **Kevin**. Lien Calendly confirmé.
+- Numéro Twilio de Kevin : numéro **américain** (pas de numéro suisse disponible ou abordable). Envoyer depuis un +1 vers la Suisse et la France donne une mauvaise image (ressemble à une arnaque) et coûte cher au client s'il répond. **Proposition : expéditeur alphanumérique « MonPilier3 »** (le nom s'affiche à la place du numéro, aucun numéro à acheter). Inconvénient : impossible de répondre au SMS → les textes renvoient vers Calendly ou WhatsApp au +41 78 316 49 43 ; un « STOP » reçu sur WhatsApp = cocher la colonne T. À vérifier côté Twilio : compte payant (pas en essai), autorisations géographiques Suisse + France, expéditeur alphanumérique accepté pour les deux pays.
+- **Rattrapage décidé par Kevin :** SMS « R » unique envoyé à l'activation à tous les leads déjà en « Pas de réponse » (24 au 01.12 : 10 numéros suisses, 14 français). Ensuite, le parcours normal SMS 1 à 3 s'applique aux nouveaux appels.
