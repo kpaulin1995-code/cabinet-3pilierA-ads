@@ -332,3 +332,9 @@ Kevin connecte Google Drive pour que la conversation Media buying modifie direct
 4. **Créas :** pilier POV livré (4,49 $), en attente de validation ; V5 selfie, V6 chat iMessage, V7 chat WhatsApp en ligne depuis le 01.12.
 5. **Suivi commercial :** rappels multiples + SMS avant appel ; confirmation la veille des RDV (40 % d'absents au R1).
 6. **Prochain point perf :** ~08.12 (1re semaine des nouvelles vidéos).
+
+## 2026-12-01 — Sheet « Prospect 3A Bancaire » : colonnes transfert
+
+- Connecteur Google Sheets disponible dans la conversation. Onglet SUIVI_COMMERCIAL : la liste déroulante « Statut » contient déjà « Signé ».
+- **Ajouté (vérifié) :** N1 « Capital transféré (CHF) » (format `#,##0 "CHF"`, validation nombre ≥ 0) et O1 « Date de signature » (format jj.mm.aaaa, validation date, calendrier) ; en-têtes en gras comme les autres.
+- **Reste :** brancher l'envoi « Signé » → événement Meta (Purchase ou TRANSFERT, value = colonne N, currency = CHF) dans l'outil qui remplit `_ID_META_SYNC` (inaccessible via l'API Sheets si c'est un script Apps Script).
