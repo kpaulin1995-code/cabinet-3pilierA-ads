@@ -322,3 +322,13 @@ Source : Adspirer (données de la veille) + formulaire. Aucune donnée personnel
 - **Landing Lovable republiée :** le code du pixel est bien présent (chargé après « Accepter » dans le bandeau cookies), avec PageView, Lead (eventID = id du lead, utile pour la déduplication avec l'API Conversions) et Schedule (Calendly). Textes conformes (plus de « indépendant », plus de noms d'assureurs, FINMA + LSFin, contact).
 - **Aucun événement site reçu au test de Kevin :** causes probables : extension AdBlock active dans son Chrome (bloque connect.facebook.net), cookies non acceptés, délai d'affichage (jusqu'à 30 min).
 - **À faire :** événement CRM « transfert signé » avec la valeur du capital ; relancer l'envoi « RDV fixé » ; plus tard, optimisation « leads de conversion ».
+
+## 2026-12-01 — Point de reprise (nouvelle conversation avec Google Drive)
+
+Kevin connecte Google Drive pour que la conversation Media buying modifie directement le Sheet « Prospect 3A Bancaire ». À reprendre dans la nouvelle conversation :
+1. **Sheet :** ajouter le statut « Transfert signé » (colonne Statut, onglet SUIVI_COMMERCIAL) + colonnes « Capital transféré (CHF) » et « Date de signature » ; identifier l'outil qui synchronise `_ID_META_SYNC` vers l'API Conversions et y ajouter l'événement transfert (Purchase / TRANSFERT, value = capital, currency = CHF). Vérifier pourquoi « RDV fixé » ne remonte plus depuis ~19 jours.
+2. **Pixel landing :** test de Kevin en navigation privée (AdBlock désactivé, cookies acceptés) → PageView / Lead / Schedule dans « Événements de test ».
+3. **Ciblage :** Kevin ne vise pas les frontaliers → proposition en attente : retirer les 9 villes françaises (« ok retirer France »).
+4. **Créas :** pilier POV livré (4,49 $), en attente de validation ; V5 selfie, V6 chat iMessage, V7 chat WhatsApp en ligne depuis le 01.12.
+5. **Suivi commercial :** rappels multiples + SMS avant appel ; confirmation la veille des RDV (40 % d'absents au R1).
+6. **Prochain point perf :** ~08.12 (1re semaine des nouvelles vidéos).
