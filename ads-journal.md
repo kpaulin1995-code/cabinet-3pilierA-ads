@@ -297,3 +297,21 @@ Source : Adspirer (données de la veille) + formulaire. Aucune donnée personnel
 
 **Lecture :** la part « en assurance » est remontée (0 % en sem. 2 → 44 %) après l'arrêt des visuels fixes. Les textes filtrants (V2b, V4b) n'ont pas marché : 450 CHF pour 1 lead. V4 (motion C) reste la pub la plus ciblée ; V2 fait du volume avec un CTR très élevé mais beaucoup de hors-cible (France, sans 3ème pilier A). V1 longue : 0 lead en 15 jours. Statuts réels (joignable / RDV / transfert) toujours inconnus.
 **Propositions (en attente d'accord) :** pause V2b, V4b, V1 longue ; garder V4 et V2 ; lancer les nouvelles créas validées (V1 courte selfie, V3 chat iMessage + WhatsApp) avec le texte 1 ; décider du pilier POV ; formulaire plus qualifiant ; obtenir les résultats des appels.
+
+## 2026-12-01 — Suivi commercial des leads + actions (« ok » de Kevin)
+
+**Statuts des 46 leads de la campagne (Google Sheet « Prospect 3A Bancaire », onglet SUIVI_COMMERCIAL, lu sur capture ; aucune donnée personnelle reportée ici) :**
+- Pas de réponse : 23 (50 %) — beaucoup n'ont reçu qu'**un seul appel**.
+- Rien à faire : 11 (24 %).
+- Positifs : **11** — RDV 2 ; R2 à fixer 4 ; R1 pas vu 4 ; prospect à fixer 1.
+- Nouveau (01.12, pas encore traité) : 1.
+- Chez les « en assurance » (15) : 6 positifs (40 %), 6 sans réponse, 1 rien à faire. Chez les autres (30) : 5 positifs (17 %) → la réponse « je n'en ai pas / en banque » du formulaire n'est pas un filtre fiable.
+- Coût par contact positif ≈ 2 783 / 11 ≈ **253 CHF** ; par RDV / R2 (6) ≈ 464 CHF. Transferts et capital : pas encore connus.
+
+**Actions (accord de Kevin) :**
+- Mis en pause : V2b `120252084898580642`, V4b `120252084902360642`, V1_Long_vendu `120251867078750642`.
+- Gardées actives : V4_motion_C, V2_AB-hookA_banque.
+- Créées puis activées (texte 1, titre 1, formulaire `1790789782189392`, @monpilier3, 9:16) : V5_courte_selfie `120252317455360642` ; V6_chat_imessage `120252317488000642` ; V7_chat_whatsapp `120252317494650642` (en examen Meta au 01.12). Pilier POV non lancé (pas encore validé).
+- Relu : 5 pubs actives (V2, V4, V5, V6, V7), 6 en pause. Budget 100 CHF/jour inchangé.
+
+**Landing Lovable proposée par Kevin** (troisieme-pilier-bancaire-analyse.lovable.app), relue : formulaire en 5 étapes, Calendly, mentions Tellancia + FINMA. **À corriger avant usage** (CLAUDE.md §3) : « indépendant » / « Notre regard indépendant » / « sans parti pris » (§3.5) ; noms d'assureurs dans le hero et le formulaire (§3.2) ; « le même avantage fiscal » en accroche (§3.8, frontaliers) ; n° LSFin absent ; ni e-mail ni téléphone. Pixel Meta non vérifié (aucun pixel sur le compte publicitaire).
