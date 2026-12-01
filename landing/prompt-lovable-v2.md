@@ -28,10 +28,10 @@ Le cabinet est rémunéré par des commissions : il ne doit jamais se dire indé
 
 ## 4. Mentions et contact (pied de page + page Mentions légales)
 - Remplace la ligne légale par : « Tellancia Sàrl · Route de Tercier 2, 1807 Blonay, Suisse · Intermédiaire d'assurance enregistré FINMA n° F01536008 · Conseiller à la clientèle inscrit au registre des conseillers LSFin n° 37143 ».
-- Ajoute un téléphone et un e-mail de contact : [TÉLÉPHONE] · [E-MAIL] (à compléter).
+- Ajoute un téléphone et un e-mail de contact : +41 78 316 49 43 · info@tellancia.ch.
 
 ## 5. Suivi des conversions (Meta Pixel), avec le consentement déjà en place
-- Ajoute le Meta Pixel avec l'ID [PIXEL_ID] (à compléter), chargé seulement après clic sur « Accepter » dans le bandeau cookies existant.
+- Ajoute le Meta Pixel ID 1117843691035686 (code standard Meta, fbevents.js), chargé et initialisé seulement après clic sur « Accepter » dans le bandeau cookies existant (aucun appel à facebook.com avant l'accord).
 - Événements : `PageView` au chargement ; `Lead` quand le formulaire est envoyé (dernière étape validée) ; `Schedule` quand un rendez-vous Calendly est confirmé (écoute de l'événement postMessage `calendly.event_scheduled`).
 - Conserve les paramètres UTM et `fbclid` de l'URL et enregistre-les avec chaque envoi du formulaire.
 
