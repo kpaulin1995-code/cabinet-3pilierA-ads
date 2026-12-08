@@ -10,6 +10,7 @@
  *   - SMS 1, 2 ou 3 selon le dernier appel coché (un seul envoi par niveau) ;
  *   - du lundi au samedi, 8 h - 20 h (heure de Genève), sinon au créneau suivant ;
  *   - numéros suisses (+41) et français (+33) uniquement ;
+ *   - au moins JOURS_MIN_ENTRE_SMS jours entre deux SMS au même lead ;
  *   - au plus MAX_SMS_PAR_PASSAGE envois par passage (sécurité).
  *
  * Identifiants Twilio : JAMAIS dans ce code.
@@ -29,6 +30,7 @@ const NUMERO_TEST = "+41783164943";
 const LIEN_CALENDLY = "https://calendly.com/tellancia-info/30min";
 const CONTACT = "WhatsApp +41 78 316 49 43";
 const MAX_SMS_PAR_PASSAGE = 40;
+const JOURS_MIN_ENTRE_SMS = 2;   // délai minimum entre deux SMS au même lead
 
 const COL_SMS = 18;   // R
 const COL_STOP = 19;  // S
@@ -128,6 +130,22 @@ function lignes_(f) {
   });
 }
 
+/** Date du dernier SMS noté en colonne R (format « dd.MM HH:mm »), ou null. */
+function dernierEnvoi_(journal) {
+  const dates = String(journal || "").match(/\d{2}\.\d{2} \d{2}:\d{2}/g);
+  if (!dates) return null;
+  const m = dates[dates.length - 1].match(/(\d{2})\.(\d{2}) (\d{2}):(\d{2})/);
+  const maintenant = new Date();
+  let d = new Date(maintenant.getFullYear(), Number(m[2]) - 1, Number(m[1]), Number(m[3]), Number(m[4]));
+  if (d > maintenant) d.setFullYear(d.getFullYear() - 1);  // passage d'année
+  return d;
+}
+
+function tropTot_(lead) {
+  const d = dernierEnvoi_(lead.journal);
+  return d !== null && (new Date() - d) < JOURS_MIN_ENTRE_SMS * 24 * 3600 * 1000;
+}
+
 function noter_(f, lead, texte) {
   const valeur = lead.journal ? lead.journal + " / " + texte : texte;
   f.getRange(lead.ligne, COL_SMS).setValue(valeur);
@@ -146,6 +164,7 @@ function relancerSms() {
       if (lead.statut !== "Pas de réponse" || lead.stop || lead.niveau === 0) return;
       const code = "SMS" + lead.niveau;
       if (lead.journal.indexOf(code) !== -1 || lead.niveau <= lead.niveauRattrapage) return;
+      if (tropTot_(lead)) return;  // le SMS partira au passage suivant le délai
       if (!lead.numero) { Logger.log("Ligne " + lead.ligne + " : numéro non valide, pas d'envoi."); return; }
       if (envoyerSms_(lead.numero, textesSms_(prenom_(lead.nom))[code])) {
         noter_(f, lead, code + " " + horodatage_());
