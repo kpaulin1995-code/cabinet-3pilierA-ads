@@ -1,7 +1,9 @@
 /**
  * RELANCE E-MAIL DES LEADS « Pas de réponse » — fichier EMAIL.gs du projet Apps Script du Sheet.
- * Expéditeur : info@tellancia.ch (doit être l'adresse du compte qui exécute le script,
- * ou un alias « Envoyer des e-mails en tant que » de ce compte Gmail).
+ * Expéditeur : info@tellancia.ch (boîte Outlook). Deux voies d'envoi :
+ *   - Brevo si la propriété de script BREVO_API_KEY existe (domaine tellancia.ch authentifié dans Brevo) ;
+ *   - sinon Gmail, avec info@tellancia.ch en alias « Envoyer des e-mails en tant que » (via le SMTP de la boîte Outlook).
+ *   Dans les deux cas, les réponses arrivent dans la boîte Outlook info@tellancia.ch.
  *
  * Feuille SUIVI_COMMERCIAL : A Date · B Nom prénom · D Mail · G « 3P où ? » · H Statut ·
  *   S « STOP » · T « E-mails envoyés » (créée par le script).
@@ -172,6 +174,23 @@ function emRendre_(blocs) {
 
 function emEnvoyer_(destinataire, mail, prefixeObjet) {
   const rendu = emRendre_(mail.blocs);
+  const objet = (prefixeObjet || "") + mail.objet;
+  // Voie 1 : Brevo (si la propriété de script BREVO_API_KEY existe) — envoi au nom de info@tellancia.ch
+  // sans passer par Gmail (domaine tellancia.ch authentifié dans Brevo).
+  const cleBrevo = PropertiesService.getScriptProperties().getProperty("BREVO_API_KEY");
+  if (cleBrevo) {
+    const rep = UrlFetchApp.fetch("https://api.brevo.com/v3/smtp/email", {
+      method: "post", contentType: "application/json", muteHttpExceptions: true,
+      headers: {"api-key": cleBrevo, accept: "application/json"},
+      payload: JSON.stringify({
+        sender: {name: EM_NOM_EXPEDITEUR, email: EM_EXPEDITEUR}, replyTo: {email: EM_EXPEDITEUR},
+        to: [{email: destinataire}], subject: objet, htmlContent: rendu.html, textContent: rendu.texte
+      })
+    });
+    if (rep.getResponseCode() >= 300) throw new Error("Brevo " + rep.getResponseCode() + " : " + rep.getContentText());
+    return;
+  }
+  // Voie 2 : Gmail, avec info@tellancia.ch comme compte ou comme alias « Envoyer en tant que ».
   const options = {htmlBody: rendu.html, name: EM_NOM_EXPEDITEUR, replyTo: EM_EXPEDITEUR};
   const compte = Session.getEffectiveUser().getEmail();
   if (compte.toLowerCase() !== EM_EXPEDITEUR) {
@@ -181,7 +200,7 @@ function emEnvoyer_(destinataire, mail, prefixeObjet) {
     }
     options.from = EM_EXPEDITEUR;
   }
-  GmailApp.sendEmail(destinataire, (prefixeObjet || "") + mail.objet, rendu.texte, options);
+  GmailApp.sendEmail(destinataire, objet, rendu.texte, options);
 }
 
 // ---------------------------------------------------------------- ÉTAPE 1 : TEST
