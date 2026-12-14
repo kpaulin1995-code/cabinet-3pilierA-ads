@@ -25,7 +25,7 @@ Chaque conversation lit ce fichier en premier et respecte toutes ses règles.
 - **On n'optimise jamais sur le coût par lead brut.**
 - **Budget :** **3 050 CHF/mois maximum** sur Meta (50 CHF/jour Suisse romande + 50 CHF/jour frontaliers, décision de Kevin du 02.11.2026). Ne jamais le dépasser.
 
-**Lead qualifié =** a un 3ème pilier A **en assurance** + joignable + accepte un RDV, avec en priorité :
+**Lead qualifié =** a un 3ème pilier A **en assurance** + joignable + accepte un RDV. **Décision de Kevin du 14.12.2026 :** un 3ème pilier A **en banque** est aussi exploitable (on peut revoir le contrat et le transférer chez nous) ; seuls les « je n'en ai pas » sont hors cible. L'angle des pubs reste l'assurance. En priorité :
 - contrat souscrit depuis **plus de [5] ans** (les contrats récents ont souvent une valeur de rachat faible : transfert rarement dans l'intérêt du client, donc peu de conversions) ;
 - valeur actuelle estimée ou prime annuelle élevée ([seuils à définir]).
 
