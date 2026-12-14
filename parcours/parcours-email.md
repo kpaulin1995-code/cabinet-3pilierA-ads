@@ -127,3 +127,10 @@ Part des leads « Pas de réponse » qui passent en RDV / R2 / Prospect à fixer
 1. Adresse d'envoi (Gmail personnel, adresse @monpilier3.ch ou @tellancia.ch ?).
 2. Rattrapage des leads « Pas de réponse » existants : oui / non.
 3. Validation ou corrections des textes.
+
+## Mise à jour 14.12.2026 — décisions de Kevin et version 2
+- **Expéditeur : info@tellancia.ch** (le script tourne sous ce compte, ou l'adresse est un alias « Envoyer en tant que » du compte qui l'exécute ; sinon le script s'arrête avec un message clair).
+- **Rattrapage : oui** (les leads « Pas de réponse » existants, en assurance ou en banque, démarrent à l'e-mail 1 dès l'activation).
+- **Textes réécrits (v2, plus de « douleur ») :** coût caché des frais, exemple chiffré (7 000 CHF/an pendant 25 ans ; 1 % de frais en plus ≈ 22 750 CHF ; 0,5 % ≈ 11 375 CHF, calculés sur les seuls montants versés, sans hypothèse de rendement, avec mention « exemple illustratif »), risque de la prime fixe, valeur de rachat, objections (E3), « si vous ne faites rien, rien ne change » (E4). Les textes v2 font foi dans `sheet/relance-email.gs` (fonction `emTextes_`) ; ceux ci-dessus sont la v1.
+- **Test obligatoire avant toute programmation** (exigence de Kevin) : `envoyerEmailsTest()` envoie 5 e-mails [TEST] à info@tellancia.ch, sans rien programmer. `lancerEmailsEtActiver()` seulement après son feu vert.
+- Colonne **T « E-mails envoyés »** créée par le script (journal « E1 15.12.2026 09:00 / … »).
