@@ -42,6 +42,26 @@ const visuels = [
     title: 'Et si demain<br>vous ne pouviez plus<br><em>travailler ?</em>',
     sub: 'Invalidité, décès :<br>ce que vos proches recevraient vraiment.',
     foot: 'Tellancia.ch' },
+  { id: '09_3pilierA_derniers_jours', theme: 'ivoire', kicker: '3ème pilier A',
+    title: 'Derniers jours<br><em>pour votre versement.</em>',
+    sub: 'Pour compter sur 2026, il doit être crédité<br>avant le 31 décembre.',
+    foot: 'Tellancia.ch' },
+  { id: '10_2027', theme: 'nuit', kicker: 'Tellancia · Genève',
+    title: '<span class="big">2027</span>',
+    sub: 'Toute l’équipe vous souhaite<br><em>une belle et heureuse année.</em>',
+    foot: 'Tellancia.ch' },
+  { id: '11_bilan_debut_annee', theme: 'ivoire', kicker: 'Début d’année',
+    title: 'Le bilan<br><em>en quatre points.</em>',
+    sub: 'Certificat LPP · 3ème pilier · assurance maladie ·<br>couverture invalidité et décès.',
+    foot: 'Tellancia.ch' },
+  { id: '12_attestations_impots', theme: 'nuit', kicker: 'Déclaration d’impôts',
+    title: 'Vos attestations,<br><em>sans rien oublier.</em>',
+    sub: '3ème pilier A · rachat LPP ·<br>primes d’assurance maladie.',
+    foot: 'Tellancia.ch' },
+  { id: '13_avis_google', theme: 'ivoire', kicker: 'Ils nous font confiance',
+    title: '<span class="big">5.0</span>',
+    sub: 'Note Google, avec NBAVIS avis.<br><em>Merci à chacun de nos clients.</em>',
+    foot: 'Tellancia.ch' },
 ];
 
 function html(v) {
@@ -72,7 +92,7 @@ h1{font-variant-numeric:lining-nums;font-weight:300;font-size:84px;line-height:1
 h1 em{font-style:italic}
 h1 .big{font-size:250px;font-weight:300;letter-spacing:.02em;line-height:1}
 .rule{width:90px;height:1px;background:${line};margin:52px auto 44px}
-.sub{font-family:Corm;font-weight:500;font-size:34px;line-height:1.38;color:${dark ? '#C9D1D5' : '#3A464D'}}
+.sub{font-variant-numeric:lining-nums;font-family:Corm;font-weight:500;font-size:34px;line-height:1.38;color:${dark ? '#C9D1D5' : '#3A464D'}}
 .sub em{font-style:italic;font-weight:300}
 .foot{position:absolute;bottom:118px;left:0;right:0;text-align:center;font-family:Mont;font-weight:400;font-size:19px;letter-spacing:.5em;text-transform:uppercase;color:${muted}}
 </style></head><body>
