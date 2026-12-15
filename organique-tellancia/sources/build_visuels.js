@@ -60,7 +60,7 @@ const visuels = [
     foot: 'Tellancia.ch' },
   { id: '13_avis_google', theme: 'ivoire', kicker: 'Ils nous font confiance',
     title: '<span class="big">5.0</span>',
-    sub: 'Note Google, avec NBAVIS avis.<br><em>Merci à chacun de nos clients.</em>',
+    sub: 'Note Google, avec 109 avis.<br><em>Merci à chacun de nos clients.</em>',
     foot: 'Tellancia.ch' },
 ];
 

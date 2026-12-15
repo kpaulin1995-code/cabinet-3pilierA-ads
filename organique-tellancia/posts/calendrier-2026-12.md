@@ -1,6 +1,6 @@
 # Calendrier Tellancia : 17 décembre 2026 → 21 janvier 2027
 
-Statut : **validé par Kevin le 15.12.2026, posts 1 à 8 programmés dans Metricool** (voir `journal.md`). Post 9 en attente du nombre d'avis Google.
+Statut : **validé par Kevin le 15.12.2026, posts 1 à 8 programmés dans Metricool** (voir `journal.md`). Post 9 : 109 avis (Kevin, 15.12).
 
 **Règle (Kevin, 15.12.2026) : Tellancia ne fait plus d'assurance maladie. Ne jamais en parler.**
 
@@ -176,7 +176,7 @@ tellancia.ch
 
 **Facebook / Instagram**
 
-[N] avis, une note de 5.0 sur Google.
+109 avis, une note de 5.0 sur Google.
 
 Derrière chaque avis, il y a une histoire : une question de prévoyance enfin éclaircie, une couverture mieux adaptée, un dossier suivi dans la durée.
 
@@ -188,6 +188,6 @@ Premier rendez-vous offert, sur tellancia.ch.
 
 **Google Business (publication, 9 h)**
 
-Merci à nos clients : [N] avis et une note de 5.0 sur Google. Chez Tellancia, cabinet de courtage indépendant à Vernier (Genève), chaque dossier est suivi dans la durée par une équipe à taille humaine. Prévoyance, 3ème pilier, protection de la famille : premier rendez-vous offert.
+Merci à nos clients : 109 avis et une note de 5.0 sur Google. Chez Tellancia, cabinet de courtage indépendant à Vernier (Genève), chaque dossier est suivi dans la durée par une équipe à taille humaine. Prévoyance, 3ème pilier, protection de la famille : premier rendez-vous offert.
 
 https://tellancia.ch/rendez-vous
