@@ -23,13 +23,14 @@ Ce dossier est indépendant des pubs « 3ème pilier A » : le sujet est plus la
 ## 3. Thèmes (piliers éditoriaux)
 
 1. **Prévoyance et retraite :** 3ème pilier A et B, LPP, libre passage, lacunes de prévoyance.
-2. **Santé et protection :** LAMal, complémentaires, assurance vie, couverture décès / invalidité.
+2. **Protection :** assurance vie, couverture décès / invalidité. (**Plus d'assurance maladie**, voir §4.)
 3. **Fiscalité personnelle :** déductions, calendrier (versement 3ème pilier A avant fin décembre). Toujours général, sans chiffre promis.
 4. **Moments de vie :** mariage, naissance, changement d'emploi, indépendance, départ de Suisse, retraite.
 5. **Le cabinet :** les coulisses, la méthode, les avis clients (avec leur accord), Genève.
 
 ## 4. Conformité (reprend CLAUDE.md §3, adaptée)
 
+- **Ne jamais parler d'assurance maladie (LAMal, complémentaires, primes, changement de caisse)** : Tellancia n'en fait plus (décision de Kevin, 15.12.2026). Les visuels `03_lamal` et `P3_lamal` sont retirés.
 - Toujours « 3ème pilier A » / « 3ème pilier B », jamais « 3A ».
 - Aucune promesse de rendement chiffré, de gain garanti, de « sans risque » ou d'économie d'impôt chiffrée.
 - Ne jamais inciter à résilier un contrat : on renvoie toujours à l'analyse.

@@ -10,12 +10,13 @@ const BLASON = 'file://' + path.join(ROOT, 'brand/blason.png');
 
 const visuels = [
   { id: 'P1_cabinet', kicker: 'Cabinet de courtage · Genève', line: 'Le conseil, <em>sur mesure.</em>' },
-  { id: 'P3_lamal', kicker: 'Assurance maladie · LAMal', line: 'Faire le point <em>avant le 30 novembre.</em>' },
   { id: 'P5_libre_passage', kicker: 'Libre passage', line: 'Entre deux emplois, <em>votre 2ème pilier vous attend.</em>' },
   { id: 'P1_cabinet_alt', kicker: 'Cabinet de courtage · Genève', line: 'Le conseil, <em>sur mesure.</em>' },
   { id: 'P5_libre_passage_alt', kicker: 'Libre passage', line: 'Entre deux emplois, <em>votre 2ème pilier vous attend.</em>' },
   { id: 'P11_retour', kicker: 'Cabinet de courtage · Genève', line: 'Une nouvelle année, <em>un regard neuf.</em>' },
   { id: 'P15_independants', kicker: 'Indépendants', line: 'Votre prévoyance <em>ne se fait pas seule.</em>' },
+  { id: 'P10_fetes', kicker: 'Tellancia · Genève', line: 'Belles fêtes <em>de fin d’année.</em>' },
+  { id: 'P13_fil_annee', kicker: '3ème pilier A', line: 'Verser <em>au fil de l’année.</em>' },
   { id: 'P7_3pilier_A_ou_B', kicker: 'Prévoyance privée', line: '3ème pilier A ou B : <em>deux chemins.</em>' },
 ];
 

@@ -1,8 +1,10 @@
 # Calendrier Tellancia : 17 décembre 2026 → 21 janvier 2027
 
-Statut : **brouillon, à valider par Kevin**. Rien n'est programmé dans Metricool.
+Statut : **validé par Kevin le 15.12.2026** (réouverture le 5 janvier confirmée). Post 9 en attente du nombre d'avis Google.
 
-Contexte : **cabinet fermé du 18.12.2026 au 04.01.2027** (journal des pubs, 15.12). Pendant la fermeture, seulement des vœux, sans appel au rendez-vous. Réouverture annoncée « dès le 5 janvier » (**à confirmer par Kevin**).
+**Règle (Kevin, 15.12.2026) : Tellancia ne fait plus d'assurance maladie. Ne jamais en parler.**
+
+Contexte : **cabinet fermé du 18.12.2026 au 04.01.2027** (journal des pubs, 15.12). Pendant la fermeture, seulement des vœux, sans appel au rendez-vous. Réouverture le **5 janvier** (confirmé).
 Rythme : mardi et jeudi, Facebook + Instagram à 12 h 15 ; Google Business à 9 h (3 posts). Le 1er janvier : 11 h.
 Alternance photo / infographie. Visuels dans `visuels/`.
 
@@ -102,7 +104,7 @@ Le bilan de début d'année, en quatre points.
 
 1. Votre certificat LPP : avoir de vieillesse, rente projetée, couvertures.
 2. Votre 3ème pilier : versements prévus, solution adaptée à vos objectifs.
-3. Votre assurance maladie : franchise et modèle toujours adaptés à votre situation ?
+3. Vos projets 2027 : achat immobilier, indépendance, retraite anticipée ? Ils ont un impact sur votre prévoyance.
 4. Votre couverture invalidité et décès : vos proches seraient-ils protégés ?
 
 Une heure suffit souvent pour y voir clair. Nous le faisons avec vous.
@@ -140,7 +142,7 @@ Déclaration d'impôts : les attestations à garder sous la main.
 Dans les prochaines semaines, vous allez recevoir plusieurs documents utiles pour votre déclaration :
 · l'attestation de versement de votre 3ème pilier A ;
 · l'attestation de rachat LPP, si vous en avez effectué un ;
-· le décompte de vos primes d'assurance maladie.
+· l'attestation de vos primes d'assurance vie (3ème pilier B), si vous en avez une.
 
 Classez-les dès réception : le jour venu, tout sera prêt.
 
@@ -186,6 +188,6 @@ Premier rendez-vous offert, sur tellancia.ch.
 
 **Google Business (publication, 9 h)**
 
-Merci à nos clients : [N] avis et une note de 5.0 sur Google. Chez Tellancia, cabinet de courtage indépendant à Vernier (Genève), chaque dossier est suivi dans la durée par une équipe à taille humaine. Prévoyance, assurance maladie, protection de la famille : premier rendez-vous offert.
+Merci à nos clients : [N] avis et une note de 5.0 sur Google. Chez Tellancia, cabinet de courtage indépendant à Vernier (Genève), chaque dossier est suivi dans la durée par une équipe à taille humaine. Prévoyance, 3ème pilier, protection de la famille : premier rendez-vous offert.
 
 https://tellancia.ch/rendez-vous
