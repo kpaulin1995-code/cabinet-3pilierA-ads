@@ -33,6 +33,7 @@ Photos FLORA : 4 variantes (0,72 $), retenues `P10_fetes` (variante b) et `P13_f
 | 12.01.2027 | 12:15 | FB + IG | 3ème pilier A au fil de l'année | P13_fil_annee (photo, IA déclarée) | 469619535 | programmé |
 | 14.01.2027 | 12:15 | FB + IG | Attestations pour les impôts | 12_attestations_impots | 469617856 | programmé |
 | 19.01.2027 | 12:15 | FB + IG | Indépendants | P15_independants (photo, IA déclarée) | 469617965 | programmé |
-| 21.01.2027 | — | FB + IG + GBP | Merci pour vos avis | 13_avis_google | — | **en attente du nombre d'avis Google** |
+| 21.01.2027 | 09:00 | GBP | Merci pour vos avis (109 avis) | 13_avis_google | 469621549 | programmé |
+| 21.01.2027 | 12:15 | FB + IG | Merci pour vos avis (109 avis) | 13_avis_google | 469621491 | programmé |
 
-Relu via `getScheduledPosts` le 15.12.2026 : 10/10 en attente (PENDING), textes, images et horaires conformes. Images envoyées par URL GitHub figée sur le commit (évite le cache).
+Relu via `getScheduledPosts` le 15.12.2026 : 12/12 en attente (PENDING), textes, images et horaires conformes. Images envoyées par URL GitHub figée sur le commit (évite le cache).
