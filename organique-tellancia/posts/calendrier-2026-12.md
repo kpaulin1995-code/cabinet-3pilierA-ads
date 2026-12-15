@@ -1,6 +1,6 @@
 # Calendrier Tellancia : 17 décembre 2026 → 21 janvier 2027
 
-Statut : **validé par Kevin le 15.12.2026** (réouverture le 5 janvier confirmée). Post 9 en attente du nombre d'avis Google.
+Statut : **validé par Kevin le 15.12.2026, posts 1 à 8 programmés dans Metricool** (voir `journal.md`). Post 9 en attente du nombre d'avis Google.
 
 **Règle (Kevin, 15.12.2026) : Tellancia ne fait plus d'assurance maladie. Ne jamais en parler.**
 

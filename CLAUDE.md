@@ -132,7 +132,7 @@ cabinet-3pilierA-ads/
 
 - **Conversation « Créa » :** produit les créas, met à jour `creas/creas-index.md`. Avant une nouvelle série, lit `ads-journal.md` pour partir des angles gagnants.
 - **Conversation « Media buying » :** utilise Adspirer, tient `ads-journal.md`, relit le journal avant chaque « point perf ».
-- **Conversation « Organique Tellancia » :** publications non payantes **au nom de Tellancia** (Facebook, Instagram, LinkedIn, Google Business) via **Metricool**. Cible particuliers, tous les métiers du cabinet. Règles propres dans `organique-tellancia/README.md` (à lire en premier). Rien n'est programmé sans l'accord explicite de Kevin.
+- **Conversation « Organique Tellancia » :** publications non payantes **au nom de Tellancia** (Facebook, Instagram, LinkedIn, Google Business) via **Metricool**. Cible particuliers, tous les métiers du cabinet. Règles propres dans `organique-tellancia/README.md` (à lire en premier). Rien n'est programmé sans l'accord explicite de Kevin. **Ne jamais parler d'assurance maladie** : Tellancia n'en fait plus (décision de Kevin, 15.12.2026).
 - **Conversation « Organique » :** publications non payantes sur la Page Facebook « Mon Pilier 3.ch » et Instagram @monpilier3. Règles de conformité (§3) et DA (§4) identiques aux pubs. Tient `organique/` (calendrier, textes, visuels). Avant une nouvelle série, lit `ads-journal.md` pour reprendre les angles qui marchent en pub, et peut réutiliser les créas de `creas/`. Ne touche jamais aux campagnes payantes ni aux réglages du compte publicitaire.
 
 ## 9. Outils et méthode (conversation création)
