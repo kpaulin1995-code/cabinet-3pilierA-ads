@@ -374,3 +374,11 @@ Kevin connecte Google Drive pour que la conversation Media buying modifie direct
 - **15.12.2026 — Relance e-mail abandonnée pour l'instant** (décision de Kevin) : info@tellancia.ch est sur Microsoft 365, l'envoi depuis Apps Script ne passe pas, et Kevin ne veut pas d'abonnement supplémentaire. Le script `sheet/relance-email.gs` reste dans le dépôt, non installé.
 - **15.12.2026 — Fermeture du cabinet du 18.12.2026 au 04.01.2027.** Question de Kevin : couper les campagnes pendant la fermeture ? Proposition en attente de confirmation (voir chat).
 - **15.12.2026 — Décision de Kevin : on coupe le 17.12 au soir.** Les deux campagnes seront mises en pause pendant la fermeture (18.12 → 04.01), après le point perf du 17.12. Économie ≈ 1 700 CHF. Reprise prévue le 04.01 au matin, avec son accord. Rappel programmé le 17.12 à 16h30. Kevin bloque son Calendly pendant la fermeture.
+
+## 2026-12-17 — Point perf 08.12 → 17.12 et pause de fermeture
+
+- **Dépense : 924 CHF** (formulaire 752, landing 172).
+- **Formulaire : 11 leads dans le Sheet depuis le 08.12, 5 exploitables** (2 en assurance, 3 en banque) → ≈ 150 CHF par lead exploitable ; **2 RDV** (un en assurance, un en banque). 3 leads du 15–16.12 encore sans statut (dont 1 en assurance) à appeler avant la fermeture.
+- **Par pub (Meta, 08–17.12) :** V4 203 CHF / 1 lead ; V2 162 / 2 ; V5 149 / 3 ; V6 149 / 3 ; V7 79 / 2. Cumul depuis le 01.12 : V5 ≈ 203 CHF, V7 ≈ 167 CHF, V4 ≈ 278 CHF (V4 avait des leads en assurance en semaine 1). Décision reportée à la reprise.
+- **Landing : 172 CHF, 41 visites, 0 lead.** Recommandation : ne pas la relancer telle quelle en janvier.
+- **17.12.2026 ~16h40 — Les 2 campagnes mises EN PAUSE** (accord de Kevin du 15.12, fermeture du cabinet 18.12 → 04.01). Relu : `3PA_Romandie-Frontaliers_2026-11` PAUSED (80 CHF/jour), `3PA_Landing_2026-12` PAUSED (20 CHF/jour). Rappel de reprise programmé le 04.01.2027 à 8h30 ; réactivation uniquement sur « lance » de Kevin.
